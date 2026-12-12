@@ -1,6 +1,6 @@
 # Jeremiah Stokes — Database Administration & Information Security Portfolio
 
-* **Candidate:** Stokes
+* **Candidate:** Jeremiah Stokes (Team 1)
 * **Institution:** Ferris State University — Department of Information Security and Intelligence
 * **Course:** ISIN 306: Security Informatics
 * **Instructor:** Dr. Greg Gogolin
@@ -10,11 +10,15 @@
 
 ## Executive Summary
 
-This portfolio demonstrates applied database architecture, enterprise security hardening, disaster recovery planning, and Transact-SQL (T-SQL) administration across Microsoft SQL Server environments. 
+The Senior Database Administrator, along with three supporting Administrators, presents these T-SQL Development and Database Administration recommendations to be implemented by CORPORATION, building directly upon CORPORATION’s established Database standards to support 1,500 end users and supporting entities. The mission readiness of CORPORATION relies upon the unified execution of these security policies, backup schedules, and standardized T-SQL database routines.
 
-Built around real-world enterprise governance scenarios (**CORPORATION**), 
+Due to the kinetic environment of CORPORATION operations, regulatory guardrails establish baseline recommendations across all departments; it is expected that these guardrails be re-examined quarterly to ensure compliance and uncover opportunities for restructuring. These guardrails require certain data to be housed, maintained, and controlled outside specific areas of operation, increasing CORPORATION's dependence on regional Cloud Service Providers (CSPs).
 
-**the deliverables in this repository highlight proficiency in relational schema modeling, role-based access control (RBAC), backup and recovery automation, transaction management, audit triggers, and query optimization.
+Proper risk mitigation requires reducing abnormal, predictable, and unforeseen circumstances that threaten the integrity of the overall operation. An assessment of CORPORATION's current and historical trends indicates that errors generated through human-in-the-loop operations, unpredictable weather patterns, technological failures, and unforeseen irregularities pose considerable danger to the current standing infrastructure.
+
+Currently, CORPORATION transaction net sales equate to approximately $250M annually with a 10% forecasted growth pattern. To enforce the security, change control, and recovery standards already established for CORPORATION without a costly system overhaul, this phase establishes standardized, authorized T-SQL routines—enforcing relational constraints, parameterized stored procedures, `TRY...CATCH` transaction rollbacks, automated audit triggers, role-based access views, active session controls, and verified T-SQL backup and restore operations.
+
+To demonstrate and standardize these controls safely prior to production deployment, the Equipment Rental Database (`equipmentrentaldb`) scenario and each numbered T-SQL script documented in this portfolio serve as CORPORATION’s authorized internal reference routines. Rather than permitting ad-hoc queries or unverified scripts across production environments, CORPORATION administrators and approved applications must utilize these validated T-SQL templates as the baseline standard across CORPORATION’s database infrastructure.
 
 ---
 
