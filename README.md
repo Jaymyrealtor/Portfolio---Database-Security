@@ -8,7 +8,8 @@ Jeremiah Stokes — Database Administration & Information Security Portfolio
 
 Overview
 
-This portfolio showcases hands-on database engineering, enterprise security hardening, disaster recovery planning, and Transact-SQL (T-SQL) administration in Microsoft SQL Server. Built around real-world governance standards (CORPORATION), these projects demonstrate end-to-end proficiency in relational database design, role-based access control, automated backup and recovery, transaction integrity, audit triggers, and query optimization.
+This portfolio showcases hands-on database engineering, enterprise security hardening, disaster recovery planning, and Transact-SQL (T-SQL) administration in Microsoft SQL Server. 
+Built around real-world governance standards (CORPORATION), these projects demonstrate end-to-end proficiency in relational database design, role-based access control, automated backup and recovery, transaction integrity, audit triggers, and query optimization.
 
 Table of Contents
 
