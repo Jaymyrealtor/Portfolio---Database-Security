@@ -1,6 +1,6 @@
 # Jeremiah Stokes — Database Administration & Information Security Portfolio
 
-* **Candidate:** Jeremiah Stokes (Team 1)
+* **Candidate:** Jeremiah Stokes
 * **Institution:** Ferris State University — Department of Information Security and Intelligence
 * **Course:** ISIN 306: Security Informatics
 * **Instructor:** Dr. Greg Gogolin
