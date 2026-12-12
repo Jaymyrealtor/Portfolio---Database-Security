@@ -23,23 +23,22 @@ Rather than recommending a costly full-system overhaul, my work in this reposito
 
 ## Table of Contents
 
-### Phase 1: Relational Database Architecture & Querying (October 2026)
-* **[Database Design 1: Install and Populate](./Database%20Design%201%20Install%20and%20Populate.pdf)** — Covers initial 8-table relational schema engineering (`Country` database), sequential master/bridge table population, and row-count validation.
-* **[SQL 1 Entity-Relationship Diagram](./SQL%201%20Diagram%2010062026.png)** — Provides a visual schema blueprint illustrating table cardinality, primary keys, and foreign key relationships across `Country`, `Continent`, `Language`, and `Person`.
-* **[SQL Lab 1 — Script (`SQL 1 10062026 .sql`)](./SQL%201%2010062026%20.sql)** — Demonstrates multi-table implied joins, aggregate functions, `LIKE` pattern filtering, `TRUNCATE` operations, `GROUP BY` summaries, and multi-table inserts.
-* **[SQL Lab 2 — Documentation](./sql%202%2010272026.pdf)** & **[Script (`sql 2 10272026.sql`)](./sql%202%2010272026.sql)** — Implements database views (`viewtwotable`), clustered primary key table definitions, `INNER`/`LEFT`/`RIGHT` outer joins, and multi-column sorting.
+### Phase 1: Relational Database Foundations, Recovery & Querying (October 2026)
+* **[Database Design 1: Install and Populate](./Database%20Design%201%20Install%20and%20Populate.pdf)** *(Oct 1, 2026)* — Covers initial 8-table relational schema engineering (`Country` database), sequential master/bridge table population, and row-count validation.
+* **[SQL 1 Entity-Relationship Diagram](./SQL%201%20Diagram%2010062026.png)** & **[Script (`SQL 1 10062026 .sql`)](./SQL%201%2010062026%20.sql)** *(Oct 6, 2026)* — Demonstrates table cardinality, multi-table implied joins, aggregate functions, `LIKE` filtering, `TRUNCATE` operations, and `GROUP BY` summaries.
+* **[CORPORATION Backup and Recovery Recommendation](./CORPORATIONSBackup%20and%20Recovery.pdf)** *(Oct 15, 2026)* — Outlines business continuity architecture, OLTP/OLAP backup retention schedules, 9-step forensic lockout/tagout recovery protocols, active session termination (`KILL`), and formal Change Control Request Forms.
+* **[SQL Lab 2 — Documentation](./sql%202%2010272026.pdf)** & **[Script (`sql 2 10272026.sql`)](./sql%202%2010272026.sql)** *(Oct 27, 2026)* — Implements database views (`viewtwotable`), clustered primary key table definitions, `INNER`/`LEFT`/`RIGHT` outer joins, and multi-column sorting.
 
-### Phase 2: Enterprise Governance, Security & Disaster Recovery (November 2026)
-* **[CORPORATION Database Standards](./CORPORATIONdatabasestandards11052026.pdf)** — Establishes baseline administrative standards, vendor/platform governance, quarterly compliance guardrails, and operational risk mitigation policies.
-* **[CORPORATION Security: Database Recommendation](./CORPORATIONSecuritydatabase11052026.pdf)** — Details defense-in-depth database security controls, passphrase/onboarding/offboarding policies, physical facility isolation, and Cloud Service Provider (CSP) boundary protections.
-* **[CORPORATION Backup and Recovery Recommendation](./CORPORATIONSBackup%20and%20Recovery.pdf)** — Outlines business continuity architecture, OLTP/OLAP backup retention schedules, 9-step forensic lockout/tagout recovery protocols, active session termination (`KILL`), and formal Change Control Request Forms.
-* **[Database Design 2](./Database%20Design%202.pdf)** — Expands relational normalization (`App` & `TOS` privacy tracking schema) alongside enforced datatype and naming standards.
+### Phase 2: Enterprise Security, Governance & Schema Standards (November 2026)
+* **[CORPORATION Security: Database Recommendation](./CORPORATIONSecuritydatabase11052026.pdf)** *(Nov 5, 2026)* — Details defense-in-depth database security controls, passphrase/onboarding/offboarding policies, physical facility isolation, and Cloud Service Provider (CSP) boundary protections.
+* **[CORPORATION Database Standards](./CORPORATIONdatabasestandards11052026.pdf)** *(Nov 10, 2026)* — Establishes baseline administrative standards, vendor/platform governance, quarterly compliance guardrails, and operational risk mitigation policies.
+* **[Database Design 2](./Database%20Design%202.pdf)** *(Nov 17, 2026)* — Expands relational normalization (`App` & `TOS` privacy tracking schema) alongside enforced datatype and naming standards.
 
-### Phase 3: Procedural T-SQL, Database Administration & Capstone Manual (December 2026)
-* **[SQL Lab 3 — DDL, Procedural Logic & Error Handling](./SQL%203%2012012026.pdf)** — Builds `IDENTITY` tables, composite/single-column indexes, database views, `IF`/`ELSE IF`/`CASE` control flow, `@@ERROR` validation, `IGNORE_DUP_KEY` deduplication, and multi-table `LEFT JOIN` reporting.
-* **[SQL Lab 4 — Relational Updates, Scalar Functions & Rate Calculations](./SQL%204%2012082026.pdf)** — Implements relational foreign-key updates (`newapp`) and engineers an `insurance` database featuring a custom scalar age-calculation function (`dbo.getage`), age-bracket views (`viewgetcustomerrate`), `BIT` rider flags, and conditional `CASE` pricing calculations.
-* **[CORPORATION T-SQL Development & Database Administration Manual](./CORPORATION_TSQL_Final.pdf)** *(Update filename if uploaded)* — Compiles 24 authorized administrative routines (`equipmentrentaldb`) covering entity/referential integrity constraints, parameterized stored procedures, `AFTER` DML audit triggers, `TRY...CATCH` transaction rollbacks, restricted reporting views/roles, active session termination, T-SQL backup/restore (`WITH MOVE`), cross-database joins, and 10,000-row synthetic dataset generation.
-* **[Competition Analysis](./Competition.pdf)** — Presents a comparative technical evaluation and strategic infrastructure assessment.
+### Phase 3: Procedural T-SQL, Automation & Technical Analysis (December 2026)
+* **[SQL Lab 3 — DDL, Procedural Logic & Error Handling](./SQL%203%2012012026.pdf)** *(Dec 1, 2026)* — Builds `IDENTITY` tables, composite/single-column indexes, database views, `IF`/`ELSE IF`/`CASE` control flow, `@@ERROR` validation, `IGNORE_DUP_KEY` deduplication, and multi-table `LEFT JOIN` reporting.
+* **[SQL Lab 4 — Relational Updates, Scalar Functions & Rate Calculations](./SQL%204%2012082026.pdf)** *(Dec 8, 2026)* — Implements relational foreign-key updates (`newapp`) and engineers an `insurance` database featuring a custom scalar age-calculation function (`dbo.getage`), age-bracket views (`viewgetcustomerrate`), `BIT` rider flags, and conditional `CASE` pricing calculations.
+* **[Competition Analysis](./Competition.pdf)** *(Dec 11, 2026)* — Presents a comparative technical evaluation and strategic infrastructure assessment.
+
 
 ---
 
