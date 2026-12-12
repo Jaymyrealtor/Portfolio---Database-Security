@@ -1,6 +1,6 @@
 # Jeremiah Stokes — Database Administration & Information Security Portfolio
 
-* **Candidate:** Jeremiah Stokes (Team 1)
+* **Candidate:** Stokes
 * **Institution:** Ferris State University — Department of Information Security and Intelligence
 * **Course:** ISIN 306: Security Informatics
 * **Instructor:** Dr. Greg Gogolin
@@ -14,7 +14,7 @@ This portfolio demonstrates applied database architecture, enterprise security h
 
 Built around real-world enterprise governance scenarios (**CORPORATION**), 
 
-* **the deliverables in this repository highlight proficiency in relational schema modeling, role-based access control (RBAC), backup and recovery automation, transaction management, audit triggers, and query optimization.
+**the deliverables in this repository highlight proficiency in relational schema modeling, role-based access control (RBAC), backup and recovery automation, transaction management, audit triggers, and query optimization.
 
 ---
 
